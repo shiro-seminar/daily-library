@@ -65,6 +65,7 @@ def article(e, entries, position):
         return f'<h{m[1]} id="section-{number}">{m[2]}</h{m[1]}>'
     body=re.sub(r'<h([23])>(.*?)</h\1>',heading,body)
     body=body.replace('<table>','<div class="table-scroll" role="region" aria-label="講義の表" tabindex="0"><table>').replace('</table>','</table></div>')
+    body=body.replace('<img ', '<img loading="lazy" decoding="async" ')
     nav=[]
     for label,index in [('前の講義',position-1),('次の講義',position+1)]:
         if 0<=index<len(entries):
