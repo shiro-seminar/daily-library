@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="アプリストアのカテゴリ再編前後を比較する概念図">
+<rect width="900" height="330" fill="#fbfaf6"/>
+<g font-family="sans-serif" fill="#26384a">
+<text x="225" y="34" text-anchor="middle" font-size="22" font-weight="bold">再編前：大きな棚</text>
+<text x="675" y="34" text-anchor="middle" font-size="22" font-weight="bold">再編後：細かな棚</text>
+<rect x="35" y="55" width="380" height="220" rx="12" fill="#e8edf1" stroke="#8193a2" stroke-width="2"/>
+<rect x="485" y="55" width="380" height="220" rx="12" fill="#e8edf1" stroke="#8193a2" stroke-width="2"/>
+<rect x="65" y="88" width="320" height="150" rx="8" fill="#d9e6ef" stroke="#47718e" stroke-width="2"/>
+<text x="225" y="116" text-anchor="middle" font-size="18">Arcade &amp; Action</text>
+<g fill="#47718e"><rect x="90" y="135" width="45" height="60" rx="5"/><rect x="145" y="135" width="45" height="60" rx="5"/><rect x="200" y="135" width="45" height="60" rx="5"/><rect x="255" y="135" width="45" height="60" rx="5"/><rect x="310" y="135" width="45" height="60" rx="5"/></g>
+<rect x="515" y="88" width="150" height="150" rx="8" fill="#d9e6ef" stroke="#47718e" stroke-width="2"/>
+<rect x="685" y="88" width="150" height="150" rx="8" fill="#f2e5cb" stroke="#a47a36" stroke-width="2"/>
+<text x="590" y="116" text-anchor="middle" font-size="18">Arcade</text><text x="760" y="116" text-anchor="middle" font-size="18">Action</text>
+<g fill="#47718e"><rect x="540" y="135" width="35" height="60" rx="5"/><rect x="585" y="135" width="35" height="60" rx="5"/></g>
+<g fill="#a47a36"><rect x="710" y="135" width="35" height="60" rx="5"/></g>
+<path d="M435 160h35m-10-10 10 10-10 10" fill="none" stroke="#26384a" stroke-width="3"/>
+<text x="225" y="305" text-anchor="middle" font-size="16">多くのアプリが同じ棚で可視性を競う</text>
+<text x="675" y="305" text-anchor="middle" font-size="16">細分化で棚内の混雑が緩和される可能性</text>
+</g></svg>
