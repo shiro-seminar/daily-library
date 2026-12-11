@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" rx="24" fill="#f7f5ef"/>
+<text x="500" y="52" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#243746">植物の水輸送と空気中の音（模式図）</text>
+<rect x="55" y="105" width="270" height="350" rx="18" fill="#e7f0df" stroke="#66875b" stroke-width="3"/>
+<path d="M190 390 C190 330 190 260 190 185" fill="none" stroke="#8b633d" stroke-width="22" stroke-linecap="round"/>
+<path d="M190 250 C145 225 130 190 112 165 M190 280 C235 250 252 215 270 190" fill="none" stroke="#66875b" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="112" cy="160" rx="35" ry="17" transform="rotate(30 112 160)" fill="#8ebd78"/>
+<ellipse cx="270" cy="185" rx="35" ry="17" transform="rotate(-30 270 185)" fill="#8ebd78"/>
+<path d="M190 390 C160 410 145 425 135 438 M190 390 C220 410 235 425 245 438" fill="none" stroke="#8b633d" stroke-width="8" stroke-linecap="round"/>
+<path d="M190 365 L190 205" stroke="#3f86b5" stroke-width="5" stroke-dasharray="10 9"/>
+<path d="M178 222 L190 202 L202 222" fill="none" stroke="#3f86b5" stroke-width="5"/>
+<text x="190" y="480" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#243746">根から葉へ水を運ぶ</text>
+<text x="190" y="510" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#52616b">木部（xylem）</text>
+<path d="M360 270 L440 270" stroke="#52616b" stroke-width="4"/>
+<path d="M425 258 L442 270 L425 282" fill="none" stroke="#52616b" stroke-width="4"/>
+<rect x="455" y="155" width="230" height="230" rx="18" fill="#f7e8d6" stroke="#bc8754" stroke-width="3"/>
+<path d="M505 205 C550 175 580 235 625 205 C650 190 655 220 632 240 C605 263 550 245 525 275 C500 300 555 330 610 300" fill="none" stroke="#8b633d" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="560" cy="230" rx="18" ry="12" fill="#ffffff" stroke="#8b633d" stroke-width="3"/>
+<ellipse cx="605" cy="290" rx="14" ry="10" fill="#ffffff" stroke="#8b633d" stroke-width="3"/>
+<text x="570" y="345" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#69472d">気泡・振動</text>
+<text x="570" y="375" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#69472d">キャビテーションの候補機構</text>
+<path d="M710 270 L775 270" stroke="#52616b" stroke-width="4"/>
+<path d="M760 258 L777 270 L760 282" fill="none" stroke="#52616b" stroke-width="4"/>
+<path d="M800 225 Q830 270 800 315 M825 200 Q875 270 825 340 M850 175 Q920 270 850 365" fill="none" stroke="#4b8f9c" stroke-width="6" stroke-linecap="round"/>
+<rect x="880" y="220" width="65" height="100" rx="12" fill="#d9e7ee" stroke="#477184" stroke-width="3"/>
+<circle cx="912" cy="245" r="12" fill="#477184"/>
+<path d="M912 258 L912 294 M898 280 L912 265 L926 280" fill="none" stroke="#477184" stroke-width="5"/>
+<text x="910" y="355" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#243746">マイク</text>
+<text x="500" y="440" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#52616b">植物内部の振動が空気へ伝わると、</text>
+<text x="500" y="468" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#52616b">離れた場所でも音波として検出できる</text>
+<text x="500" y="525" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#77838a">概念図：寸法・頻度・測定値を示すものではありません</text>
+</svg>
