@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#f7f4ed"/>
+  <text x="500" y="48" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#263449">ハイチ独立と「独立債務」の形成</text>
+  <text x="500" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5d6672">出来事の順序を示す概念図。金額・期間の比例尺度ではない</text>
+  <line x1="105" y1="270" x2="895" y2="270" stroke="#9b8d78" stroke-width="5"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="130" cy="270" r="13" fill="#476b87"/>
+    <text x="130" y="225" font-size="22" font-weight="bold" fill="#263449">1791</text>
+    <text x="130" y="315" font-size="17" fill="#263449">奴隷蜂起</text>
+    <text x="130" y="340" font-size="14" fill="#5d6672">革命戦争へ</text>
+    <circle cx="315" cy="270" r="13" fill="#476b87"/>
+    <text x="315" y="225" font-size="22" font-weight="bold" fill="#263449">1804</text>
+    <text x="315" y="315" font-size="17" fill="#263449">独立宣言</text>
+    <text x="315" y="340" font-size="14" fill="#5d6672">ハイチ共和国</text>
+    <circle cx="520" cy="270" r="13" fill="#a64b3c"/>
+    <text x="520" y="225" font-size="22" font-weight="bold" fill="#8b392e">1825</text>
+    <text x="520" y="315" font-size="17" fill="#263449">フランス王令</text>
+    <text x="520" y="340" font-size="14" fill="#5d6672">1億5000万フラン要求</text>
+    <circle cx="725" cy="270" r="13" fill="#476b87"/>
+    <text x="725" y="225" font-size="22" font-weight="bold" fill="#263449">1838</text>
+    <text x="725" y="315" font-size="17" fill="#263449">再交渉・承認</text>
+    <text x="725" y="340" font-size="14" fill="#5d6672">総額9000万フランへ</text>
+    <circle cx="890" cy="270" r="13" fill="#476b87"/>
+    <text x="890" y="225" font-size="22" font-weight="bold" fill="#263449">1883</text>
+    <text x="890" y="315" font-size="17" fill="#263449">補償金完済</text>
+    <text x="890" y="340" font-size="14" fill="#5d6672">支払過程の終盤</text>
+  </g>
+  <rect x="95" y="405" width="810" height="92" rx="14" fill="#e8e1d4" stroke="#b9aa93"/>
+  <text x="500" y="438" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#263449">独立後に生じた財政の連鎖</text>
+  <text x="500" y="470" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#263449">承認条件としての補償金 → 海外借入れ → 輸出税収による返済 → 長期の債務負担</text>
+  <text x="500" y="535" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#69717b">出典：Oosterlinck et al. (2022)、Blancpain (2003) などに基づき作成</text>
+</svg>
