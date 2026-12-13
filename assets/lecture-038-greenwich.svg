@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+  <rect width="1100" height="650" fill="#f7f5ef"/>
+  <text x="550" y="52" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#26364a">グリニッジの「ゼロ度」は二つある？</text>
+  <text x="550" y="86" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#596675">旧来の天文観測と、現代の地球固定座標系の違い</text>
+  <rect x="75" y="125" width="950" height="350" rx="20" fill="#ffffff" stroke="#c8c4b9" stroke-width="2"/>
+  <line x1="400" y1="170" x2="400" y2="420" stroke="#a44d3e" stroke-width="7"/>
+  <line x1="700" y1="170" x2="700" y2="420" stroke="#28708a" stroke-width="7"/>
+  <text x="400" y="155" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#8c3c32">Airy Transit Circle</text>
+  <text x="700" y="155" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#205c72">現代のゼロ子午線</text>
+  <path d="M400 215 Q520 185 700 215" fill="none" stroke="#b9b1a2" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M400 385 Q520 415 700 385" fill="none" stroke="#b9b1a2" stroke-width="3" stroke-dasharray="8 8"/>
+  <text x="550" y="285" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#26364a">約102 m</text>
+  <text x="550" y="316" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#596675">地表上の東西方向のずれ</text>
+  <text x="550" y="350" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#596675">模式図：距離・角度・地形は縮尺どおりではない</text>
+  <rect x="95" y="505" width="440" height="95" rx="14" fill="#f1e6df" stroke="#d3b7a8"/>
+  <text x="315" y="540" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#713d32">天文経度</text>
+  <text x="315" y="572" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#513e39">重力に沿う鉛直線・星の観測</text>
+  <rect x="565" y="505" width="440" height="95" rx="14" fill="#e0edf0" stroke="#a8c4cb"/>
+  <text x="785" y="540" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#205c72">測地経度</text>
+  <text x="785" y="572" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#34535d">基準楕円体・地球中心座標系</text>
+  <text x="550" y="630" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#68717b">Malys et al. (2015) の説明に基づく独自概念図</text>
+</svg>
