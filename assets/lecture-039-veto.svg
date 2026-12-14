@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <rect width="960" height="420" fill="#fbfaf6"/>
+  <text x="480" y="42" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#202a35">全会一致の二つの作用</text>
+  <rect x="55" y="82" width="390" height="250" rx="18" fill="#e8f1e9" stroke="#527b5b" stroke-width="2"/>
+  <rect x="515" y="82" width="390" height="250" rx="18" fill="#f6e9e4" stroke="#a45b48" stroke-width="2"/>
+  <text x="250" y="125" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#284d31">少数派の保護</text>
+  <text x="710" y="125" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#783d30">決定の停滞</text>
+  <g font-family="sans-serif" font-size="18" fill="#263238" text-anchor="middle">
+    <rect x="105" y="160" width="290" height="55" rx="10" fill="#fff" stroke="#8ba991"/>
+    <text x="250" y="194">異なる集団が参加</text>
+    <path d="M250 218 V247" stroke="#527b5b" stroke-width="3"/>
+    <path d="M241 239 L250 250 L259 239" fill="none" stroke="#527b5b" stroke-width="3"/>
+    <rect x="105" y="260" width="290" height="48" rx="10" fill="#fff" stroke="#8ba991"/>
+    <text x="250" y="291">妥協・安心の確保</text>
+    <rect x="565" y="160" width="290" height="55" rx="10" fill="#fff" stroke="#c58c7d"/>
+    <text x="710" y="194">一人が反対</text>
+    <path d="M710 218 V247" stroke="#a45b48" stroke-width="3"/>
+    <path d="M701 239 L710 250 L719 239" fill="none" stroke="#a45b48" stroke-width="3"/>
+    <rect x="565" y="260" width="290" height="48" rx="10" fill="#fff" stroke="#c58c7d"/>
+    <text x="710" y="291">会期・決定が停止</text>
+  </g>
+  <text x="480" y="375" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#59636e">制度の効果は、争点・緊急性・運用環境によって変わる</text>
+</svg>
