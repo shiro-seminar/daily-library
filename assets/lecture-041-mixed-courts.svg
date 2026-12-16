@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">反奴隷貿易混合委員会裁判所の仕組み</title>
+  <desc id="desc">二国間条約、海軍による拿捕、混合委員会裁判所での審理、船の没収と人々の解放、または船の釈放という流れを示す。</desc>
+  <rect width="1000" height="430" fill="#f7f4ec"/>
+  <text x="500" y="42" text-anchor="middle" font-size="25" font-weight="bold" fill="#243447">19世紀の反奴隷貿易法廷</text>
+  <g font-family="sans-serif" fill="#243447" text-anchor="middle">
+    <rect x="45" y="105" width="205" height="105" rx="15" fill="#dce7ed" stroke="#54748b" stroke-width="2"/>
+    <text x="147" y="145" font-size="20" font-weight="bold">二国間条約</text>
+    <text x="147" y="176" font-size="15">臨検権・裁判手続を合意</text>
+    <rect x="295" y="105" width="205" height="105" rx="15" fill="#e8e0ce" stroke="#9a8050" stroke-width="2"/>
+    <text x="397" y="145" font-size="20" font-weight="bold">海軍による拿捕</text>
+    <text x="397" y="176" font-size="15">疑いのある船を確保</text>
+    <rect x="545" y="105" width="205" height="105" rx="15" fill="#dce7ed" stroke="#54748b" stroke-width="2"/>
+    <text x="647" y="145" font-size="20" font-weight="bold">混合委員会法廷</text>
+    <text x="647" y="176" font-size="15">複数国の裁判官が審理</text>
+    <path d="M250 157 H285 M500 157 H535" stroke="#34495e" stroke-width="3" fill="none"/>
+    <path d="M277 149 L287 157 L277 165 M527 149 L537 157 L527 165" stroke="#34495e" stroke-width="3" fill="none"/>
+    <path d="M647 210 V260 H365 V285 M647 260 H790 V285" stroke="#34495e" stroke-width="3" fill="none"/>
+    <path d="M357 275 L365 287 L373 275 M782 275 L790 287 L798 275" stroke="#34495e" stroke-width="3" fill="none"/>
+    <rect x="225" y="290" width="280" height="95" rx="15" fill="#dce9d8" stroke="#64865b" stroke-width="2"/>
+    <text x="365" y="328" font-size="20" font-weight="bold">違反が認定</text>
+    <text x="365" y="357" font-size="16">船を没収し、乗せられた人々を解放</text>
+    <rect x="650" y="290" width="280" height="95" rx="15" fill="#f0dfd8" stroke="#a76a56" stroke-width="2"/>
+    <text x="790" y="328" font-size="20" font-weight="bold">違反が立証されない</text>
+    <text x="790" y="357" font-size="16">船を釈放</text>
+  </g>
+  <text x="500" y="413" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#5d6670">制度の模式図。個別事件の手順や地理的位置を示すものではない。</text>
+</svg>
