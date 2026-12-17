@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="t d">
+<title id="t">アンティキティラ島の機械：証拠と復元</title>
+<desc id="d">観測された破片、銘文、歯車の周期計算、裏面の表示、前面の惑星表示モデルの関係を示す概念図。</desc>
+<rect width="1100" height="650" fill="#f7f4ec"/>
+<g font-family="sans-serif" fill="#263746">
+<text x="550" y="48" font-size="28" font-weight="bold" text-anchor="middle">青銅の歯車が「周期」を「表示」に変える</text>
+<rect x="55" y="95" width="285" height="115" rx="16" fill="#dce7ed" stroke="#54748b" stroke-width="2"/>
+<text x="197" y="132" font-size="21" font-weight="bold" text-anchor="middle">現存する証拠</text>
+<text x="197" y="166" font-size="16" text-anchor="middle">歯車・軸・穴・銘文</text>
+<text x="197" y="190" font-size="14" text-anchor="middle">X線CTで内部を観察</text>
+<rect x="407" y="95" width="285" height="115" rx="16" fill="#e9e1ce" stroke="#9b8050" stroke-width="2"/>
+<text x="549" y="132" font-size="21" font-weight="bold" text-anchor="middle">周期を歯車比へ</text>
+<text x="549" y="166" font-size="16" text-anchor="middle">回転速度を比率で変換</text>
+<text x="549" y="190" font-size="14" text-anchor="middle">複数の歯車列を組み合わせる</text>
+<rect x="760" y="95" width="285" height="115" rx="16" fill="#dce9d8" stroke="#64865b" stroke-width="2"/>
+<text x="902" y="132" font-size="21" font-weight="bold" text-anchor="middle">利用者が読む表示</text>
+<text x="902" y="166" font-size="16" text-anchor="middle">暦・月相・食・惑星位置</text>
+<text x="902" y="190" font-size="14" text-anchor="middle">天体の周期を可視化</text>
+<g stroke="#42566a" stroke-width="3" fill="none"><path d="M340 152 H397 M692 152 H750"/><path d="M387 143 L399 152 L387 161 M740 143 L752 152 L740 161"/></g>
+<text x="550" y="265" font-size="20" font-weight="bold" text-anchor="middle">裏面：比較的強い物証が残る周期表示</text>
+<rect x="95" y="295" width="420" height="120" rx="15" fill="#e6edf1" stroke="#54748b" stroke-width="2"/>
+<text x="305" y="335" font-size="20" font-weight="bold" text-anchor="middle">メトン周期</text>
+<text x="305" y="370" font-size="17" text-anchor="middle">19太陽年 ≈ 235朔望月</text>
+<text x="305" y="396" font-size="14" text-anchor="middle">太陽暦と月の暦を対応させる</text>
+<rect x="585" y="295" width="420" height="120" rx="15" fill="#e6edf1" stroke="#54748b" stroke-width="2"/>
+<text x="795" y="335" font-size="20" font-weight="bold" text-anchor="middle">サロス周期</text>
+<text x="795" y="370" font-size="17" text-anchor="middle">約223朔望月 ≈ 18年と11日</text>
+<text x="795" y="396" font-size="14" text-anchor="middle">似た条件の食が再び起こる</text>
+<path d="M550 210 V275" stroke="#42566a" stroke-width="2" fill="none"/>
+<text x="550" y="465" font-size="20" font-weight="bold" text-anchor="middle">前面：銘文と断片から組み立てる復元モデル</text>
+<rect x="170" y="490" width="760" height="95" rx="15" fill="#f0dfd8" stroke="#a76a56" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="550" y="528" font-size="20" font-weight="bold" text-anchor="middle">太陽・月・水星・金星・火星・木星・土星のリング表示</text>
+<text x="550" y="560" font-size="16" text-anchor="middle">2021年論文による有力な機構案。個々の機能に証拠の強さの違いがある。</text>
+<text x="550" y="625" font-size="14" text-anchor="middle" fill="#5b6872">模式図。実物の寸法・歯数・配置を再現したものではない。</text>
+</g></svg>
