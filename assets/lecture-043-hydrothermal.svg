@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">熱水噴出孔の循環と食物網</title>
+<desc id="desc">海水が海底の割れ目から地下へ入り、熱せられ岩石と反応した後、熱水として噴出する。化学合成微生物が有機物を作り、動物や共生生物へエネルギーが渡る概念図。</desc>
+<rect width="1100" height="680" fill="#f4f7f8"/>
+<g font-family="sans-serif" fill="#203747">
+<text x="550" y="45" text-anchor="middle" font-size="28" font-weight="bold">太陽光の届かない海底で、エネルギーはどう流れるか</text>
+<rect x="65" y="85" width="970" height="100" rx="18" fill="#dcebf2" stroke="#5b879e" stroke-width="2"/>
+<text x="550" y="123" text-anchor="middle" font-size="23" font-weight="bold">海水</text>
+<text x="550" y="157" text-anchor="middle" font-size="17">海面由来の酸素や硫酸塩などを含む</text>
+<path d="M300 185 L300 270 L420 360" stroke="#3983a6" stroke-width="8" fill="none"/>
+<path d="M800 185 L800 270 L680 360" stroke="#3983a6" stroke-width="8" fill="none"/>
+<path d="M285 250 L300 275 L315 250 M785 250 L800 275 L815 250" stroke="#3983a6" stroke-width="4" fill="none"/>
+<path d="M410 360 L450 300 L650 300 L690 360 L650 425 L450 425 Z" fill="#e8d9bd" stroke="#9a8059" stroke-width="3"/>
+<text x="550" y="344" text-anchor="middle" font-size="22" font-weight="bold">熱せられた岩石</text>
+<text x="550" y="378" text-anchor="middle" font-size="17">水と岩石が反応</text>
+<text x="550" y="405" text-anchor="middle" font-size="15">熱・硫化水素・金属成分など</text>
+<path d="M550 425 L550 500" stroke="#b85b36" stroke-width="9" fill="none"/>
+<path d="M535 485 L550 510 L565 485" stroke="#b85b36" stroke-width="4" fill="none"/>
+<path d="M510 500 L535 465 L550 445 L565 465 L590 500" fill="#5c6a72" stroke="#334b5a" stroke-width="3"/>
+<text x="550" y="540" text-anchor="middle" font-size="19" font-weight="bold">熱水噴出孔</text>
+<text x="550" y="568" text-anchor="middle" font-size="15">冷たい海水と混ざり、鉱物が沈殿することも</text>
+<rect x="65" y="585" width="970" height="70" rx="14" fill="#e3eee0" stroke="#64865d" stroke-width="2"/>
+<text x="550" y="615" text-anchor="middle" font-size="20" font-weight="bold">化学エネルギー → 微生物の化学合成 → 有機物 → 動物・共生生物</text>
+<text x="550" y="640" text-anchor="middle" font-size="14">模式図。流路や生物の位置・大きさは実際の測定配置を示さない。</text>
+</g>
+</svg>
