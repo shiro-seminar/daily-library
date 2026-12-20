@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">中世ボローニャ大学の学生自治</title>
+<desc id="desc">学生が地域ごとの団体を作り、代表を選び、会費を集めて教師と契約する。都市と皇帝の特権が団体の保護を支える模式図。</desc>
+<rect width="1100" height="680" fill="#f5f3ed"/>
+<g font-family="sans-serif" fill="#263746">
+<text x="550" y="48" text-anchor="middle" font-size="29" font-weight="bold">学生団体は、どうやって大学を動かしたか</text>
+<rect x="80" y="95" width="420" height="130" rx="18" fill="#e5edf4" stroke="#55758b" stroke-width="3"/>
+<text x="290" y="140" text-anchor="middle" font-size="24" font-weight="bold">学生たち</text>
+<text x="290" y="178" text-anchor="middle" font-size="18">出身地域ごとの相互扶助団体</text>
+<text x="290" y="205" text-anchor="middle" font-size="16">ナティオ（nationes）</text>
+<path d="M290 225 V285" stroke="#4c7187" stroke-width="5" fill="none"/>
+<path d="M277 270 L290 290 L303 270" stroke="#4c7187" stroke-width="4" fill="none"/>
+<rect x="80" y="300" width="420" height="130" rx="18" fill="#e8e3d4" stroke="#8a7956" stroke-width="3"/>
+<text x="290" y="345" text-anchor="middle" font-size="24" font-weight="bold">大学団（universitas）</text>
+<text x="290" y="383" text-anchor="middle" font-size="18">代表者を選ぶ・会費を集める</text>
+<text x="290" y="410" text-anchor="middle" font-size="16">規則を作り、共同で交渉する</text>
+<path d="M500 365 H610" stroke="#4c7187" stroke-width="5"/>
+<path d="M590 352 L615 365 L590 378" stroke="#4c7187" stroke-width="4" fill="none"/>
+<rect x="630" y="300" width="390" height="130" rx="18" fill="#e2eee4" stroke="#63856a" stroke-width="3"/>
+<text x="825" y="345" text-anchor="middle" font-size="24" font-weight="bold">教師との契約</text>
+<text x="825" y="383" text-anchor="middle" font-size="18">報酬・講義回数・扱う法文</text>
+<text x="825" y="410" text-anchor="middle" font-size="16">規則違反には罰金も</text>
+<rect x="630" y="95" width="390" height="130" rx="18" fill="#f1e3dc" stroke="#a16e55" stroke-width="3"/>
+<text x="825" y="140" text-anchor="middle" font-size="24" font-weight="bold">都市・皇帝の権力</text>
+<text x="825" y="178" text-anchor="middle" font-size="18">保護・特権・法的承認</text>
+<text x="825" y="205" text-anchor="middle" font-size="16">1158年 Authentica Habita など</text>
+<path d="M825 225 V285" stroke="#a16e55" stroke-width="5" fill="none"/>
+<path d="M812 270 L825 290 L838 270" stroke="#a16e55" stroke-width="4" fill="none"/>
+<rect x="80" y="490" width="940" height="105" rx="18" fill="#e8eaf0" stroke="#69758a" stroke-width="2"/>
+<text x="550" y="532" text-anchor="middle" font-size="23" font-weight="bold">自治の核心</text>
+<text x="550" y="570" text-anchor="middle" font-size="19">団体が代表を選び、規則を定め、外部と交渉する権限</text>
+<text x="550" y="640" text-anchor="middle" font-size="15">模式図。時期や団体によって制度の細部は異なる。</text>
+</g>
+</svg>
