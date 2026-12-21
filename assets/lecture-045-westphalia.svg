@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+<title id="title">1648年のウェストファリア講和の二つの側面</title>
+<desc id="desc">ミュンスターとオスナブリュックで結ばれた講和条約が、対外的な和平と神聖ローマ帝国内部の憲法的取り決めを同時に含んだことを示す概念図。</desc>
+<rect width="1100" height="690" fill="#f7f5ef"/>
+<g font-family="sans-serif" fill="#243746">
+<text x="550" y="52" text-anchor="middle" font-size="30" font-weight="bold">1648年の講和は「二層」の合意だった</text>
+<rect x="65" y="105" width="455" height="150" rx="18" fill="#e6edf4" stroke="#55758b" stroke-width="3"/>
+<text x="292" y="150" text-anchor="middle" font-size="25" font-weight="bold">ミュンスター</text>
+<text x="292" y="190" text-anchor="middle" font-size="19">皇帝・帝国側とフランス側</text>
+<text x="292" y="224" text-anchor="middle" font-size="17">領土・同盟・対外関係の調整</text>
+<rect x="580" y="105" width="455" height="150" rx="18" fill="#e8eee2" stroke="#6b8460" stroke-width="3"/>
+<text x="807" y="150" text-anchor="middle" font-size="25" font-weight="bold">オスナブリュック</text>
+<text x="807" y="190" text-anchor="middle" font-size="19">皇帝・帝国側とスウェーデン側</text>
+<text x="807" y="224" text-anchor="middle" font-size="17">帝国内の宗派・領邦秩序も規定</text>
+<path d="M292 255 V310 H550 V350" stroke="#55758b" stroke-width="4" fill="none"/>
+<path d="M807 255 V310 H550" stroke="#6b8460" stroke-width="4" fill="none"/>
+<rect x="125" y="365" width="850" height="120" rx="18" fill="#f1e6d9" stroke="#a47a52" stroke-width="3"/>
+<text x="550" y="410" text-anchor="middle" font-size="25" font-weight="bold">1648年の講和秩序</text>
+<text x="550" y="450" text-anchor="middle" font-size="19">戦争の終結 ＋ 神聖ローマ帝国の内部ルールの再調整</text>
+<path d="M550 485 V530" stroke="#6b7180" stroke-width="4"/>
+<path d="M537 515 L550 535 L563 515" stroke="#6b7180" stroke-width="4" fill="none"/>
+<rect x="125" y="550" width="850" height="85" rx="16" fill="#e9e9ef" stroke="#74758a" stroke-width="2"/>
+<text x="550" y="585" text-anchor="middle" font-size="21" font-weight="bold">ここから「主権国家体制」が一夜で誕生した、と言えるか？</text>
+<text x="550" y="615" text-anchor="middle" font-size="16">後世の国際秩序の説明と、1648年の条文を分けて考える</text>
+</g>
+</svg>
