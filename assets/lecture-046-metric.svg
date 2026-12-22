@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+<title id="title">メートル法の成立と単位のつながり</title>
+<desc id="desc">地球の子午線弧からメートルを定め、十進法で長さ、体積、質量をつなぐ構想を示す概念図。</desc>
+<rect width="1100" height="690" fill="#f7f5ef"/>
+<g font-family="sans-serif" fill="#243746">
+<text x="550" y="55" text-anchor="middle" font-size="31" font-weight="bold">地球を基準に、単位をつなぐ</text>
+<circle cx="260" cy="285" r="155" fill="#e7eef3" stroke="#52778d" stroke-width="4"/>
+<ellipse cx="260" cy="285" rx="65" ry="155" fill="none" stroke="#7897a7" stroke-width="2"/>
+<path d="M260 130 V440" stroke="#a45c48" stroke-width="5"/>
+<path d="M245 145 L260 125 L275 145 M245 425 L260 445 L275 425" fill="none" stroke="#a45c48" stroke-width="4"/>
+<path d="M105 285 H415" stroke="#7897a7" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="260" y="485" text-anchor="middle" font-size="20" font-weight="bold">子午線弧の測量</text>
+<text x="260" y="518" text-anchor="middle" font-size="17">地球の大きさを観測から推定</text>
+<path d="M445 285 H535" stroke="#687b86" stroke-width="4"/>
+<path d="M520 272 L540 285 L520 298" fill="none" stroke="#687b86" stroke-width="4"/>
+<rect x="555" y="205" width="445" height="155" rx="20" fill="#f1e6d9" stroke="#a47a52" stroke-width="3"/>
+<text x="777" y="250" text-anchor="middle" font-size="26" font-weight="bold">メートル</text>
+<text x="777" y="292" text-anchor="middle" font-size="20">地球の子午線を基準にした長さの単位</text>
+<text x="777" y="330" text-anchor="middle" font-size="17">1790年代に測量・制度化</text>
+<path d="M777 360 V415" stroke="#687b86" stroke-width="4"/>
+<path d="M764 400 L777 420 L790 400" fill="none" stroke="#687b86" stroke-width="4"/>
+<rect x="110" y="445" width="880" height="175" rx="18" fill="#e8eee2" stroke="#6b8460" stroke-width="3"/>
+<text x="550" y="485" text-anchor="middle" font-size="24" font-weight="bold">十進法で組み立てる単位体系</text>
+<rect x="160" y="515" width="210" height="75" rx="12" fill="#ffffff" stroke="#6b8460" stroke-width="2"/>
+<text x="265" y="545" text-anchor="middle" font-size="20" font-weight="bold">長さ</text>
+<text x="265" y="575" text-anchor="middle" font-size="17">m・cm・km</text>
+<rect x="445" y="515" width="210" height="75" rx="12" fill="#ffffff" stroke="#6b8460" stroke-width="2"/>
+<text x="550" y="545" text-anchor="middle" font-size="20" font-weight="bold">体積</text>
+<text x="550" y="575" text-anchor="middle" font-size="17">m³・L</text>
+<rect x="730" y="515" width="210" height="75" rx="12" fill="#ffffff" stroke="#6b8460" stroke-width="2"/>
+<text x="835" y="545" text-anchor="middle" font-size="20" font-weight="bold">質量</text>
+<text x="835" y="575" text-anchor="middle" font-size="17">g・kg</text>
+</g>
+</svg>
