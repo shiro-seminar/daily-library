@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#fbfaf6"/>
+  <text x="500" y="48" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#20252b">一冊の本を成立させた外交ネットワーク</text>
+  <rect x="365" y="95" width="270" height="94" rx="16" fill="#e8e2d5" stroke="#635d50" stroke-width="2"/>
+  <text x="500" y="132" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#20252b">ヨアヒム・ド・</text>
+  <text x="500" y="160" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#20252b">ウィックフォールト</text>
+  <text x="500" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">仲介・交渉・調整</text>
+  <path d="M500 189 V240 M180 240 H820 M180 240 V280 M500 240 V280 M820 240 V280" fill="none" stroke="#59636e" stroke-width="3"/>
+  <rect x="65" y="280" width="230" height="100" rx="14" fill="#dce8f2" stroke="#45647f" stroke-width="2"/>
+  <text x="180" y="319" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#1d3448">ステュアート家</text>
+  <text x="180" y="349" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d3448">王位回復・王党派支持</text>
+  <rect x="385" y="280" width="230" height="100" rx="14" fill="#e7e1f0" stroke="#65537e" stroke-width="2"/>
+  <text x="500" y="319" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#352746">オラニエ宮廷</text>
+  <text x="500" y="349" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#352746">王朝関係・外交方針</text>
+  <rect x="705" y="280" width="230" height="100" rx="14" fill="#f1e1dc" stroke="#8a5548" stroke-width="2"/>
+  <text x="820" y="319" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#512e27">フランス大使館</text>
+  <text x="820" y="349" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#512e27">王政維持・勢力関係</text>
+  <path d="M180 380 V430 H500 M500 380 V430 M820 380 V430 H500 V455" fill="none" stroke="#59636e" stroke-width="3"/>
+  <rect x="330" y="455" width="340" height="78" rx="14" fill="#dce9dc" stroke="#527052" stroke-width="2"/>
+  <text x="500" y="487" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#203b26">サルマシウスの著作</text>
+  <text x="500" y="514" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#203b26">原稿・修正・複数言語での出版</text>
+  <text x="500" y="580" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555">協力の理由は一つではない。利害調整が出版を可能にした。</text>
+</svg>
