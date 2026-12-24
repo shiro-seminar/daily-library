@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">マヤ都市の成長と縮小を説明する三つの経路</title>
+<desc id="desc">気候ショック、集団間紛争、農業インフラ投資が人口集中と都市化に関わり、都市の利益と費用の変化が人口流出につながる概念図。</desc>
+<rect width="1200" height="760" fill="#f7f4ec"/>
+<text x="600" y="62" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="700" fill="#263b35">都市に人が集まる三つの経路</text>
+<text x="600" y="98" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#53645d">古典期マヤ低地を説明する理論枠組み（模式図）</text>
+<g font-family="sans-serif">
+<rect x="70" y="145" width="300" height="125" rx="18" fill="#e7d9b8" stroke="#94784a" stroke-width="2"/>
+<text x="220" y="190" text-anchor="middle" font-size="25" font-weight="700" fill="#463b2b">気候ショック</text>
+<text x="220" y="228" text-anchor="middle" font-size="18" fill="#463b2b">乾燥・収穫低下</text>
+<rect x="450" y="145" width="300" height="125" rx="18" fill="#d9e2dc" stroke="#54786a" stroke-width="2"/>
+<text x="600" y="190" text-anchor="middle" font-size="25" font-weight="700" fill="#29473b">集団間紛争</text>
+<text x="600" y="228" text-anchor="middle" font-size="18" fill="#29473b">分散居住の防衛費用</text>
+<rect x="830" y="145" width="300" height="125" rx="18" fill="#d9dfeb" stroke="#667b9c" stroke-width="2"/>
+<text x="980" y="190" text-anchor="middle" font-size="25" font-weight="700" fill="#33445f">共同投資</text>
+<text x="980" y="228" text-anchor="middle" font-size="18" fill="#33445f">水路・貯水池・段々畑</text>
+<g fill="none" stroke="#66736b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220 270 V335 H600 V390"/>
+<path d="M600 270 V390"/>
+<path d="M980 270 V335 H600"/>
+<path d="M590 378 L600 394 L610 378"/>
+</g>
+<rect x="350" y="400" width="500" height="125" rx="20" fill="#355c4c"/>
+<text x="600" y="449" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">人口集中・都市化</text>
+<text x="600" y="487" text-anchor="middle" font-size="19" fill="#edf3ee">防衛・共同施設・生産の利益</text>
+<path d="M600 525 V580" stroke="#66736b" stroke-width="4" fill="none"/>
+<path d="M590 568 L600 584 L610 568" stroke="#66736b" stroke-width="4" fill="none"/>
+<rect x="330" y="590" width="540" height="105" rx="18" fill="#ead9d4" stroke="#a56e61" stroke-width="2"/>
+<text x="600" y="632" text-anchor="middle" font-size="26" font-weight="700" fill="#69433b">利益と費用の再配分</text>
+<text x="600" y="667" text-anchor="middle" font-size="18" fill="#69433b">資源制約・不平等・農村の回復 → 流出の可能性</text>
+</g>
+<text x="600" y="735" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#6c756e">矢印は理論上の関係を示す。効果量・年代・単一の因果順序を表さない。</text>
+</svg>
