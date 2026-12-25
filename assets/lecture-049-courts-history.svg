@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">法廷における過去・現在・未来</title>
+<desc id="desc">歴史的資料や記憶が法廷で証拠と手続きに組み込まれ、判決となり、社会の歴史的意識と将来の政治構想に影響する循環を示す概念図。</desc>
+<rect width="960" height="600" fill="#f7f4ec"/>
+<text x="480" y="52" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#263b4a" font-weight="bold">法廷は過去をどう現在へ運ぶのか</text>
+<rect x="55" y="115" width="235" height="130" rx="18" fill="#d8e4e8" stroke="#55717d" stroke-width="2"/>
+<text x="172" y="158" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#263b4a" font-weight="bold">過去</text>
+<text x="172" y="194" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#263b4a">史料・記憶・証言</text>
+<rect x="365" y="115" width="235" height="130" rx="18" fill="#e7ddc8" stroke="#907a4d" stroke-width="2"/>
+<text x="482" y="158" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#493d28" font-weight="bold">法廷</text>
+<text x="482" y="194" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#493d28">証拠・手続き・解釈</text>
+<rect x="675" y="115" width="235" height="130" rx="18" fill="#dce6d9" stroke="#5f7b5c" stroke-width="2"/>
+<text x="792" y="158" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#2f4a32" font-weight="bold">判決</text>
+<text x="792" y="194" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#2f4a32">法的な確定・権威</text>
+<g stroke="#59636b" stroke-width="4" fill="none"><path d="M290 180 H350"/><path d="M338 168 L350 180 L338 192"/><path d="M600 180 H660"/><path d="M648 168 L660 180 L648 192"/></g>
+<path d="M792 245 V315 H480 V355" fill="none" stroke="#59636b" stroke-width="4"/>
+<path d="M468 343 L480 355 L492 343" fill="none" stroke="#59636b" stroke-width="4"/>
+<rect x="300" y="355" width="360" height="105" rx="18" fill="#e8d9dc" stroke="#94616c" stroke-width="2"/>
+<text x="480" y="397" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#57333b" font-weight="bold">社会の歴史的意識</text>
+<text x="480" y="430" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#57333b">何を記憶し、誰を成員とみなすか</text>
+<path d="M480 460 V510" fill="none" stroke="#59636b" stroke-width="4"/>
+<path d="M468 498 L480 510 L492 498" fill="none" stroke="#59636b" stroke-width="4"/>
+<rect x="300" y="510" width="360" height="65" rx="16" fill="#263b4a"/>
+<text x="480" y="551" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#ffffff" font-weight="bold">未来の政治構想・政策</text>
+<text x="70" y="310" font-size="16" font-family="sans-serif" fill="#59636b">※概念上の関係を示す模式図</text>
+</svg>
