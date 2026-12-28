@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" fill="#f7f5ef"/>
+  <text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#263746">天文観測の時刻を信頼できるものにする</text>
+  <rect x="70" y="130" width="250" height="150" rx="18" fill="#dce8ef" stroke="#456779" stroke-width="3"/>
+  <text x="195" y="180" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#263746">時計</text>
+  <text x="195" y="220" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#263746">振り子・機構</text>
+  <text x="195" y="250" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#263746">設置環境・調整</text>
+  <rect x="475" y="130" width="250" height="150" rx="18" fill="#e7e2f0" stroke="#76618f" stroke-width="3"/>
+  <text x="600" y="180" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#342c45">観測者</text>
+  <text x="600" y="220" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#342c45">操作・監視</text>
+  <text x="600" y="250" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#342c45">経験・目的</text>
+  <rect x="880" y="130" width="250" height="150" rx="18" fill="#dcebdd" stroke="#54785a" stroke-width="3"/>
+  <text x="1005" y="180" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#263b2a">観測記録</text>
+  <text x="1005" y="220" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#263b2a">時刻の比較</text>
+  <text x="1005" y="250" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#263b2a">天体位置の推定</text>
+  <g stroke="#56636b" stroke-width="4" fill="none">
+    <path d="M330 205 H460"/>
+    <path d="M445 190 L460 205 L445 220"/>
+    <path d="M735 205 H865"/>
+    <path d="M850 190 L865 205 L850 220"/>
+  </g>
+  <rect x="250" y="380" width="700" height="135" rx="18" fill="#f2e4c8" stroke="#9a7843" stroke-width="3"/>
+  <text x="600" y="425" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#4d3b20">共有される観測実践・標準化</text>
+  <text x="600" y="465" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#4d3b20">校正・比較・記録・保守の手順を揃える</text>
+  <text x="600" y="495" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#4d3b20">道具の性能を、再現可能な測定へつなぐ</text>
+  <path d="M600 290 V365" stroke="#9a7843" stroke-width="4" fill="none"/>
+  <path d="M585 350 L600 365 L615 350" stroke="#9a7843" stroke-width="4" fill="none"/>
+  <text x="600" y="575" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b6268">模式図：論文の論点を概念的に整理したもので、実測値・史料図の再現ではない</text>
+</svg>
