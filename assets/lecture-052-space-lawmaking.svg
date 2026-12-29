@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <rect width="1200" height="650" fill="#f7f8fa"/>
+  <text x="600" y="55" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#172b4d">国際法制定への「参加」を四段階で見る</text>
+  <rect x="80" y="100" width="1040" height="100" rx="18" fill="#dce8f5" stroke="#456b91" stroke-width="3"/>
+  <text x="115" y="142" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17324f">1　構成員資格</text>
+  <text x="115" y="177" font-family="sans-serif" font-size="21" fill="#17324f">そもそも会議のメンバーに選ばれたか</text>
+  <path d="M600 202 V226" stroke="#53677e" stroke-width="4"/>
+  <path d="M590 216 L600 229 L610 216" fill="none" stroke="#53677e" stroke-width="4"/>
+  <rect x="80" y="235" width="1040" height="100" rx="18" fill="#e4eee8" stroke="#5d806a" stroke-width="3"/>
+  <text x="115" y="277" font-family="sans-serif" font-size="25" font-weight="bold" fill="#214b35">2　出席可能性</text>
+  <text x="115" y="312" font-family="sans-serif" font-size="21" fill="#214b35">会議に出席し、資料を読み、準備して発言できたか</text>
+  <path d="M600 337 V361" stroke="#53677e" stroke-width="4"/>
+  <path d="M590 351 L600 364 L610 351" fill="none" stroke="#53677e" stroke-width="4"/>
+  <rect x="80" y="370" width="1040" height="100" rx="18" fill="#f7ead8" stroke="#a67a3f" stroke-width="3"/>
+  <text x="115" y="412" font-family="sans-serif" font-size="25" font-weight="bold" fill="#68451c">3　意思決定への影響力</text>
+  <text x="115" y="447" font-family="sans-serif" font-size="21" fill="#68451c">発言や反対意見が決定に反映されたか</text>
+  <path d="M600 472 V496" stroke="#53677e" stroke-width="4"/>
+  <path d="M590 486 L600 499 L610 486" fill="none" stroke="#53677e" stroke-width="4"/>
+  <rect x="80" y="505" width="1040" height="100" rx="18" fill="#eee5f3" stroke="#82648f" stroke-width="3"/>
+  <text x="115" y="547" font-family="sans-serif" font-size="25" font-weight="bold" fill="#4b3459">4　起草への関与</text>
+  <text x="115" y="582" font-family="sans-serif" font-size="21" fill="#4b3459">条文の文言や最終案を作る段階に加われたか</text>
+</svg>
