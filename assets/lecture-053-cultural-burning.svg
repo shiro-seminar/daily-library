@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f7f8f6"/>
+  <text x="600" y="52" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#203b35">季節的な土地利用と、年輪に残る火の記録</text>
+  <rect x="55" y="95" width="330" height="245" rx="18" fill="#e8eee3" stroke="#607d5d" stroke-width="3"/>
+  <text x="220" y="135" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#29472c">春の土地利用</text>
+  <text x="85" y="183" font-family="sans-serif" font-size="20" fill="#29472c">・農耕地の準備</text>
+  <text x="85" y="224" font-family="sans-serif" font-size="20" fill="#29472c">・狩猟と採集</text>
+  <text x="85" y="265" font-family="sans-serif" font-size="20" fill="#29472c">・小規模な火入れ</text>
+  <text x="85" y="307" font-family="sans-serif" font-size="17" fill="#29472c">季節と資源に合わせた活動</text>
+  <path d="M390 215 H475" stroke="#52675d" stroke-width="4"/>
+  <path d="M460 203 L478 215 L460 227" fill="none" stroke="#52675d" stroke-width="4"/>
+  <rect x="490" y="95" width="320" height="245" rx="18" fill="#f5ead7" stroke="#a77b43" stroke-width="3"/>
+  <text x="650" y="135" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#68451f">森林の火のパターン</text>
+  <text x="520" y="183" font-family="sans-serif" font-size="20" fill="#68451f">・場所ごとに小さな火</text>
+  <text x="520" y="224" font-family="sans-serif" font-size="20" fill="#68451f">・時期をずらして発生</text>
+  <text x="520" y="265" font-family="sans-serif" font-size="20" fill="#68451f">・春の火災痕が多い</text>
+  <text x="520" y="307" font-family="sans-serif" font-size="17" fill="#68451f">雷・気候と人の活動が関与</text>
+  <path d="M815 215 H900" stroke="#52675d" stroke-width="4"/>
+  <path d="M885 203 L903 215 L885 227" fill="none" stroke="#52675d" stroke-width="4"/>
+  <rect x="915" y="95" width="230" height="245" rx="18" fill="#e4ebf1" stroke="#58748b" stroke-width="3"/>
+  <text x="1030" y="135" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#29445b">年輪資料</text>
+  <circle cx="1030" cy="222" r="65" fill="#d8b987" stroke="#805d37" stroke-width="3"/>
+  <circle cx="1030" cy="222" r="48" fill="none" stroke="#805d37" stroke-width="3"/>
+  <circle cx="1030" cy="222" r="30" fill="none" stroke="#805d37" stroke-width="3"/>
+  <path d="M1030 222 L1075 182" stroke="#8b3d2f" stroke-width="8" stroke-linecap="round"/>
+  <text x="1030" y="316" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#29445b">傷の年を推定</text>
+  <rect x="55" y="390" width="1090" height="250" rx="18" fill="#fff" stroke="#9aa69c" stroke-width="2"/>
+  <text x="90" y="435" font-family="sans-serif" font-size="23" font-weight="bold" fill="#203b35">研究で比較した記録（1600〜1870年）</text>
+  <rect x="90" y="470" width="450" height="125" rx="12" fill="#e8eee3" stroke="#607d5d" stroke-width="2"/>
+  <text x="315" y="510" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#29472c">Ndeeの伝統的領域</text>
+  <text x="315" y="550" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#29472c">34地点・649本</text>
+  <text x="315" y="580" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#29472c">平均火災間隔 約3.9年</text>
+  <rect x="660" y="470" width="450" height="125" rx="12" fill="#e4ebf1" stroke="#58748b" stroke-width="2"/>
+  <text x="885" y="510" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#29445b">周辺地域</text>
+  <text x="885" y="550" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#29445b">277地点・3,880本</text>
+  <text x="885" y="580" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#29445b">平均火災間隔 約11年</text>
+  <text x="600" y="682" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#59675f">模式図。上段は概念的な流れ、下段の数値はRoos et al. (2025) の研究結果。</text>
+</svg>
