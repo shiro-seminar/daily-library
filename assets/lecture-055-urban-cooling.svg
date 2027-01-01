@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" fill="#f7f5ef"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#24352d" font-weight="700">都市の緑が熱を和らげる二つの経路</text>
+  <rect x="55" y="95" width="500" height="455" rx="22" fill="#fffdf8" stroke="#d8d3c5" stroke-width="2"/>
+  <rect x="645" y="95" width="500" height="455" rx="22" fill="#fffdf8" stroke="#d8d3c5" stroke-width="2"/>
+  <text x="305" y="140" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#315b3e" font-weight="700">① 日射を遮る</text>
+  <circle cx="305" cy="210" r="42" fill="#f2b84b"/>
+  <g stroke="#d89a2e" stroke-width="5" stroke-linecap="round">
+    <path d="M305 151V137 M305 283V269 M246 210H232 M378 210H364 M263 168L253 158 M357 252L347 242 M347 168L357 158 M253 252L263 242"/>
+  </g>
+  <path d="M305 260 L305 360" stroke="#d89a2e" stroke-width="5" stroke-dasharray="12 10"/>
+  <path d="M305 360 L305 390" stroke="#d89a2e" stroke-width="5" stroke-dasharray="12 10"/>
+  <path d="M305 390 L270 390 L340 390" stroke="#d89a2e" stroke-width="4" fill="none"/>
+  <rect x="105" y="405" width="400" height="74" rx="12" fill="#d9d7cf"/>
+  <text x="305" y="450" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#3b3b37">地面・建物への直射を減らす</text>
+  <path d="M215 330 Q305 260 395 330" stroke="#477c4c" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <path d="M305 330V405" stroke="#76563d" stroke-width="18"/>
+  <path d="M205 320 Q180 280 220 260 Q250 230 280 260 Q315 225 345 255 Q390 245 410 285 Q420 320 385 335 Z" fill="#4f8b55"/>
+  <text x="305" y="520" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#315b3e">樹冠が日陰をつくる</text>
+  <text x="895" y="140" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#315b3e" font-weight="700">② 蒸散で熱を使う</text>
+  <path d="M895 405V270" stroke="#76563d" stroke-width="20"/>
+  <path d="M895 310 Q830 240 770 285 M895 330 Q960 250 1020 285" stroke="#477c4c" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M895 270 Q850 200 805 220 Q780 250 830 280 Q870 300 895 270 Z" fill="#4f8b55"/>
+  <path d="M895 270 Q940 200 985 220 Q1010 250 960 280 Q920 300 895 270 Z" fill="#4f8b55"/>
+  <g fill="#4d9bb0" stroke="#367b8d" stroke-width="2">
+    <path d="M820 205 C800 180 820 160 820 150 C820 160 840 180 820 205Z"/>
+    <path d="M895 190 C875 165 895 145 895 135 C895 145 915 165 895 190Z"/>
+    <path d="M970 205 C950 180 970 160 970 150 C970 160 990 180 970 205Z"/>
+  </g>
+  <path d="M820 330 Q895 360 970 330" stroke="#4d9bb0" stroke-width="4" fill="none" stroke-dasharray="8 8"/>
+  <rect x="695" y="405" width="400" height="74" rx="12" fill="#dcecf0"/>
+  <text x="895" y="450" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#285c6a">水が蒸発するとき周囲の熱を奪う</text>
+  <text x="895" y="520" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#315b3e">葉から水蒸気が出る</text>
+  <text x="600" y="590" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#6b6a62">模式図：冷却の仕組みを説明する概念図。温度の実測値は示していない。</text>
+</svg>
